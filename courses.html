@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>College AMS</title>
+    <!-- Google font Robota? -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- fontawsome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Navebar start Here -->
+    <nav class="sticky top-0 z-50">
+      <div
+        class="border-2 border-blue-700 bg-blue-800 text-white flex flex-wrap items-center justify-between py-2 px-4 sm:px-[50px]"
+      >
+        <div class="flex items-center space-x-3">
+          <img
+            class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl"
+            src="image/logo.png"
+            alt="Logo"
+          />
+          <h1
+            class="text-sm sm:text-xl md:text-2xl font-bold leading-snug ml-2 md:ml-6 text-left"
+          >
+            Headway Engineering Institute<br class="sm:hidden" />
+            <span class="hidden sm:inline">-</span> Admission Portal
+          </h1>
+        </div>
+        <input type="checkbox" id="menu-toggle" class="hidden peer" />
+
+        <label
+          for="menu-toggle"
+          class="block sm:hidden cursor-pointer ml-auto text-xl"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </label>
+
+        <div
+          class="w-full sm:w-auto peer-checked:flex hidden sm:flex flex-col sm:flex-row sm:items-center sm:gap-6 mt-2 sm:mt-0 font-bold text-sm sm:text-base md:text-[17px]"
+        >
+          <ul
+            class="flex flex-col sm:flex-row gap-2 sm:gap-6 text-center w-full sm:w-auto"
+          >
+            <li><a href="#home" class="block py-2 sm:py-0">Home</a></li>
+            <li><a href="#courses" class="block py-2 sm:py-0">Courses</a></li>
+            <li><a href="#Apply" class="block py-2 sm:py-0">Apply</a></li>
+            <li><a href="#contact" class="block py-2 sm:py-0">Contact</a></li>
+            <li><a href="login.html" class="block py-2 sm:py-0">Login</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- navbar end here -->
+
+    <div id="courses" class="w-full h-auto bg-gray-50 py-12 px-4">
+      <div class="text-center mb-12">
+        <h1 class="text-4xl font-bold text-black mb-4">Our Courses</h1>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          Begin your journey toward excellence with programs in Computer, Civil,
+          Electrical, Architecture, and Textile — crafted to shape tomorrow’s
+          leaders.
+        </p>
+      </div>
+
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center"
+      >
+        <!-- Computer -->
+        <div
+          class="bg-white shadow-lg rounded-lg overflow-hidden w-[300px] hover:scale-105 transition duration-300"
+        >
+          <img
+            src="image/cst.jpg"
+            class="w-full h-48 object-cover"
+            alt="Computer Technology"
+          />
+          <div class="p-4">
+            <h2 class="text-xl font-semibold text-center mb-2">
+              Computer Technology
+            </h2>
+            <div class="flex justify-center items-center text-gray-600 gap-2">
+              <i class="fa-solid fa-clock"></i>
+              <span>4 Years</span> | <span>1 Semester 6 Months</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Civil -->
+        <div
+          class="bg-white shadow-lg rounded-lg overflow-hidden w-[300px] hover:scale-105 transition duration-300"
+        >
+          <img
+            src="image/civil1.jpg"
+            class="w-full h-48 object-cover"
+            alt="Civil Technology"
+          />
+          <div class="p-4">
+            <h2 class="text-xl font-semibold text-center mb-2">
+              Civil Technology
+            </h2>
+            <div class="flex justify-center items-center text-gray-600 gap-2">
+              <i class="fa-solid fa-clock"></i>
+              <span>4 Years</span> | <span>1 Semester 6 Month</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Electrical -->
+        <div
+          class="bg-white shadow-lg rounded-lg overflow-hidden w-[300px] hover:scale-105 transition duration-300"
+        >
+          <img
+            src="image/electrical2.jpg"
+            class="w-full h-48 object-cover"
+            alt="Electrical Technology"
+          />
+          <div class="p-4">
+            <h2 class="text-xl font-semibold text-center mb-2">
+              Electrical Technology
+            </h2>
+            <div class="flex justify-center items-center text-gray-600 gap-2">
+              <i class="fa-solid fa-clock"></i>
+              <span>4 Years</span> | <span>1 Semester 6 Month</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Second row: only 2 items centered -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 justify-center mt-10">
+        <!-- Architecture -->
+        <div
+          class="bg-white shadow-lg rounded-lg overflow-hidden w-[300px] hover:scale-105 transition duration-300 mx-auto"
+        >
+          <img
+            src="image/Architecture1.jpg"
+            class="w-full h-48 object-cover"
+            alt="Architecture Technology"
+          />
+          <div class="p-4">
+            <h2 class="text-xl font-semibold text-center mb-2">
+              Architecture Technology
+            </h2>
+            <div class="flex justify-center items-center text-gray-600 gap-2">
+              <i class="fa-solid fa-clock"></i>
+              <span>4 Years</span> | <span>1 Semester 6 Month</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Textile -->
+        <div
+          class="bg-white shadow-lg rounded-lg overflow-hidden w-[300px] hover:scale-105 transition duration-300 mx-auto"
+        >
+          <img
+            src="image/Textile1.jpg"
+            class="w-full h-48 object-cover"
+            alt="Textile Technology"
+          />
+          <div class="p-4">
+            <h2 class="text-xl font-semibold text-center mb-2">
+              Textile Technology
+            </h2>
+            <div class="flex justify-center items-center text-gray-600 gap-2">
+              <i class="fa-solid fa-clock"></i>
+              <span>4 Years</span> | <span>1 Semester 6 Month</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

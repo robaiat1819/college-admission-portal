@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>College AMS</title>
+    <!-- Google font Robota? -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- fontawsome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <!-- Navebar start Here -->
+
+    <nav class="sticky top-0 z-50">
+      <div
+        class="border-2 border-blue-700 bg-blue-800 text-white flex flex-wrap items-center justify-between py-2 px-4 sm:px-[50px]"
+      >
+        <div class="flex items-center space-x-3">
+          <img
+            class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl"
+            src="image/logo.png"
+            alt="Logo"
+          />
+          <h1
+            class="text-sm sm:text-xl md:text-2xl font-bold leading-snug ml-2 md:ml-6 text-left"
+          >
+            Headway Engineering Institute<br class="sm:hidden" />
+            <span class="hidden sm:inline">-</span> Admission Portal
+          </h1>
+        </div>
+        <input type="checkbox" id="menu-toggle" class="hidden peer" />
+
+        <label
+          for="menu-toggle"
+          class="block sm:hidden cursor-pointer ml-auto text-xl"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </label>
+
+        <div
+          class="w-full sm:w-auto peer-checked:flex hidden sm:flex flex-col sm:flex-row sm:items-center sm:gap-6 mt-2 sm:mt-0 font-bold text-sm sm:text-base md:text-[17px]"
+        >
+          <ul
+            class="flex flex-col sm:flex-row gap-2 sm:gap-6 text-center w-full sm:w-auto"
+          >
+            <li><a href="#home" class="block py-2 sm:py-0">Home</a></li>
+            <li><a href="#courses" class="block py-2 sm:py-0">Courses</a></li>
+            <li><a href="#apply" class="block py-2 sm:py-0">Apply</a></li>
+            <li><a href="#contact" class="block py-2 sm:py-0">Contact</a></li>
+            <li><a href="login.html" class="block py-2 sm:py-0">Login</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Welcome Page start here -->
+
+    <div
+      id="home"
+      class="min-h-screen flex flex-col items-center justify-center bg-gradient-to-b from-slate-100 to-slate-200 text-center px-4"
+    >
+      <h1 class="text-3xl md:text-5xl font-bold text-gray-900 mb-2">
+        Welcome To <br />
+        <span class="text-blue-600 justify-center"
+          >Headway Engineering Institute</span
+        >
+      </h1>
+      <p class="text-gray-600 max-w-xl mt-4 mb-6">
+        Shaping tomorrow's leaders through innovative education, cutting-edge
+        research, and transformative experiences. Your journey to success starts
+        here.
+      </p>
+      <div class="flex gap-4">
+        <a
+          href="#apply"
+          class="bg-gray-900 text-white px-6 py-2 rounded-lg hover:bg-gray-700 transition"
+          >Apply Now</a
+        >
+        <a
+          href="#courses"
+          class="border-2 border-gray-800 px-6 py-2 rounded-lg hover:bg-gray-100 transition"
+          >Explore Courses</a
+        >
+      </div>
+    </div>
+
+    <!-- Welcome Page End Here -->
+
+    <!-- Course Page start here -->
+
+    <div id="courses" class="scroll-mt-20 w-full h-auto bg-gray-50 py-12 px-4">
+      <div class="text-center mb-12">
+        <h1 class="text-4xl font-bold text-black mb-4">Our Courses</h1>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          Begin your journey toward excellence with programs in Computer, Civil,
+          Electrical, Architecture, and Textile — crafted to shape tomorrow’s
+          leaders.
+        </p>
+      </div>
+
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center"
+      >
+        <!-- Computer -->
+        <div
+          class="bg-white shadow-lg rounded-lg overflow-hidden w-[300px] hover:scale-105 transition duration-300"
+        >
+          <img
+            src="image/cst.jpg"
+            class="w-full h-48 object-cover"
+            alt="Computer Technology"
+          />
+          <div class="p-4">
+            <h2 class="text-xl font-semibold text-center mb-2">
+              Computer Technology
+            </h2>
+            <div class="flex justify-center items-center text-gray-600 gap-2">
+              <i class="fa-solid fa-clock"></i>
+              <span>4 Years</span> | <span>1 Semester 6 Months</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Civil -->
+        <div
+          class="bg-white shadow-lg rounded-lg overflow-hidden w-[300px] hover:scale-105 transition duration-300"
+        >
+          <img
+            src="image/civil1.jpg"
+            class="w-full h-48 object-cover"
+            alt="Civil Technology"
+          />
+          <div class="p-4">
+            <h2 class="text-xl font-semibold text-center mb-2">
+              Civil Technology
+            </h2>
+            <div class="flex justify-center items-center text-gray-600 gap-2">
+              <i class="fa-solid fa-clock"></i>
+              <span>4 Years</span> | <span>1 Semester 6 Month</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Electrical -->
+        <div
+          class="bg-white shadow-lg rounded-lg overflow-hidden w-[300px] hover:scale-105 transition duration-300"
+        >
+          <img
+            src="image/electrical2.jpg"
+            class="w-full h-48 object-cover"
+            alt="Electrical Technology"
+          />
+          <div class="p-4">
+            <h2 class="text-xl font-semibold text-center mb-2">
+              Electrical Technology
+            </h2>
+            <div class="flex justify-center items-center text-gray-600 gap-2">
+              <i class="fa-solid fa-clock"></i>
+              <span>4 Years</span> | <span>1 Semester 6 Month</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 justify-center mt-10">
+        <!-- Architecture -->
+        <div
+          class="bg-white shadow-lg rounded-lg overflow-hidden w-[300px] hover:scale-105 transition duration-300 mx-auto"
+        >
+          <img
+            src="image/Architecture1.jpg"
+            class="w-full h-48 object-cover"
+            alt="Architecture Technology"
+          />
+          <div class="p-4">
+            <h2 class="text-xl font-semibold text-center mb-2">
+              Architecture Technology
+            </h2>
+            <div class="flex justify-center items-center text-gray-600 gap-2">
+              <i class="fa-solid fa-clock"></i>
+              <span>4 Years</span> | <span>1 Semester 6 Month</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Textile -->
+        <div
+          class="bg-white shadow-lg rounded-lg overflow-hidden w-[300px] hover:scale-105 transition duration-300 mx-auto"
+        >
+          <img
+            src="image/Textile1.jpg"
+            class="w-full h-48 object-cover"
+            alt="Textile Technology"
+          />
+          <div class="p-4">
+            <h2 class="text-xl font-semibold text-center mb-2">
+              Textile Technology
+            </h2>
+            <div class="flex justify-center items-center text-gray-600 gap-2">
+              <i class="fa-solid fa-clock"></i>
+              <span>4 Years</span> | <span>1 Semester 6 Month</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- course page end here  -->
+
+    <!-- Apply Start here -->
+    <div
+      id="apply"
+      class="scroll-mt-20 bg-gradient-to-r from-blue-100 to-blue-200 min-h-screen flex items-center justify-center p-4 pt-7"
+    >
+      <div class="bg-white shadow-xl rounded-lg p-7 w-full max-w-3xl">
+        <h1 class="text-3xl text-center text-[#7158e2]">
+          HEADWAY ENGINEERING INSTITUTE
+        </h1>
+        <h2 class="text-center p-1 text-4xl">Diploma In Engineering</h2>
+        <h2 class="text-3xl font-bold mb-6 text-center p-2 text-blue-700">
+          Apply For Admission
+        </h2>
+        <p class="text-center text-xl p-0">
+          Take the first step towards your bright future
+        </p>
+        <form action="#" class="space-y-4">
+          <!-- Name -->
+          <div>
+            <label class="block font-medium text-gray-700">Full Name</label>
+            <input
+              type="text"
+              placeholder="Enter your full name"
+              minlength="5"
+              maxlength="27"
+              class="mt-1 w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            />
+          </div>
+          <!-- Father Name -->
+
+          <div>
+            <label class="block font-medium text-gray-700">Father Name</label>
+            <input
+              type="text"
+              placeholder="Enter your father name"
+              minlength="5"
+              maxlength="27"
+              class="mt-1 w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            />
+          </div>
+
+          <!-- Mother name -->
+
+          <div>
+            <label class="block font-medium text-gray-700">Mother Name</label>
+            <input
+              type="text"
+              placeholder="Enter your mother name"
+              minlength="5"
+              maxlength="27"
+              class="mt-1 w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            />
+          </div>
+
+          <!-- SSC Roll  -->
+          <div>
+            <label class="block font-medium text-gray-700">SSC ROll</label>
+            <input
+              type="number"
+              placeholder="xxxxxxx"
+              minlength="5"
+              maxlength="10"
+              class="max mt-1 w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            />
+          </div>
+
+          <!-- SSC Registration -->
+
+          <div>
+            <label class="block font-medium text-gray-700"
+              >SSC Registration</label
+            >
+            <input
+              type="number"
+              placeholder="xxxxxxx"
+              minlength="7"
+              maxlength="14"
+              class="mt-1 w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            />
+          </div>
+
+          <!-- Email -->
+          <div>
+            <label class="block font-medium text-gray-700">Email</label>
+            <input
+              type="email"
+              placeholder="example@mail.com"
+              class="mt-1 w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            />
+          </div>
+
+          <!--Your Phone -->
+          <div>
+            <label class="block font-medium text-gray-700"
+              >Your Phone Number</label
+            >
+            <input
+              type="tel"
+              placeholder="01XXXXXXXXX"
+              maxlength="11"
+              class="mt-1 w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            />
+          </div>
+
+          <!-- Guardian Phone Number -->
+
+          <div>
+            <label class="block font-medium text-gray-700"
+              >Guardian Phone Number</label
+            >
+            <input
+              type="tel"
+              placeholder="01XXXXXXXXX"
+              maxlength="11"
+              class="mt-1 w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            />
+          </div>
+
+          <!-- Department -->
+          <div>
+            <label class="block font-medium text-gray-700"
+              >Select Department</label
+            >
+            <select
+              class="mt-1 w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            >
+              <option value="">-- Choose --</option>
+              <option>Computer Technology</option>
+              <option>Civil Technology</option>
+              <option>Electrical Technology</option>
+              <option>Architecture Technology</option>
+              <option>Textile Technology</option>
+            </select>
+          </div>
+
+          <!-- Date of Birth -->
+          <div>
+            <label class="block font-medium text-gray-700">Date of Birth</label>
+            <input
+              type="date"
+              class="mt-1 w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            />
+          </div>
+
+          <!-- Gender -->
+          <div>
+            <label class="block font-medium text-gray-700 mb-1">Gender</label>
+            <div class="flex items-center gap-4">
+              <label
+                ><input type="radio" name="gender" value="male" class="mr-1" />
+                Male</label
+              >
+              <label
+                ><input
+                  type="radio"
+                  name="gender"
+                  value="female"
+                  class="mr-1"
+                />
+                Female</label
+              >
+              <label
+                ><input type="radio" name="gender" value="other" class="mr-1" />
+                Other</label
+              >
+            </div>
+          </div>
+
+          <!-- Document  -->
+
+          <div class="p-1 block font-medium text-gray-700">
+            <label class="" for="">Upload Your Document</label> <br />
+            <input
+              class="border border-dashed rounded-lg w-60 h-20 p-5 m-2"
+              type="file"
+              name="Document"
+              id="input-Document"
+              required
+              multiple
+            />
+          </div>
+
+          <!-- Photo -->
+
+          <div class="p-1 block font-medium text-gray-700">
+            <label for="">Upload Your Photo</label> <br />
+            <input
+              class="border border-dashed rounded-lg w-60 h-20 p-5 m-2"
+              type="file"
+              name="image"
+              id="input-photo"
+              required
+            />
+          </div>
+
+          <!-- Address -->
+          <div>
+            <label class="block font-medium text-gray-700">Address</label>
+            <textarea
+              rows="3"
+              placeholder="Enter your address"
+              class="mt-1 w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            ></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="text-center">
+            <button
+              type="submit"
+              class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition duration-300 font-semibold"
+            >
+              Submit Application
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <!-- Apply End here -->
+
+    <!-- contact start here  -->
+
+    <div id="contact" class="scroll-mt-20 max-w-6xl mx-auto px-4 py-12 pb-20">
+      <h2 class="text-4xl font-bold text-center mb-4">Contact Us</h2>
+      <p class="text-center text-lg text-gray-600 mb-12">
+        Have questions? We'd love to hear from you. Send us a message and we'll
+        respond as soon as possible.
+      </p>
+
+      <div class="flex flex-col md:flex-row gap-8">
+        <!-- Contact Info -->
+        <div class="md:w-50% space-y-6">
+          <div>
+            <h3 class="text-xl font-semibold mb-2">Contact Us</h3>
+            <div class="space-y-4">
+              <div class="flex items-start gap-4">
+                <span class="text-xl text-gray-700 mt-1">
+                  <i class="fas fa-envelope"></i>
+                </span>
+
+                <div>
+                  <p class="font-semibold">Email</p>
+                  <p>info@headway.edu.bd</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <!-- <span class="text-2xl"></span> -->
+                <span class="text-gray-700">
+                  <i class="fas fa-phone mr-1 text-blue-500"></i>
+                </span>
+
+                <div>
+                  <p class="font-semibold">Phone</p>
+                  <p>
+                    +8801318-221526 <br />
+                    <span>+8801318-221527</span>
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <!-- <span class="text-2xl">📍</span> -->
+                <span class="text-xl text-gray-700 mt-1">
+                  <i class="fas fa-location-dot"></i>
+                </span>
+
+                <div>
+                  <p class="font-semibold">Address</p>
+                  <p>
+                    Galleria Complex (7th Floor) <br />
+                    <span>Zindabazar, Sylhet 3100</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-gray-100 p-4 rounded-md">
+            <h4 class="font-semibold mb-2">Office Hours</h4>
+            <p>
+              Sunday - Thursday :
+              <span class="float-right">9:00 AM - 3:00 PM</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="md:w-1/2 space-y-4 bg-white shadow-md p-6 rounded-md">
+          <div>
+            <label class="block font-semibold mb-1" for="name">Name *</label>
+            <input
+              type="text"
+              id="name"
+              placeholder="Enter your name"
+              class="w-full border rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            />
+          </div>
+          <div>
+            <label class="block font-semibold mb-1" for="email">Email *</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Enter your email"
+              class="w-full border rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            />
+          </div>
+          <div>
+            <label class="block font-semibold mb-1" for="message"
+              >Message *</label
+            >
+
+            <input
+              id="message"
+              rows="5"
+              placeholder="Enter your message"
+              class="w-full border rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+              type="text"
+            />
+          </div>
+          <button
+            type="submit"
+            class="bg-gray-900 text-white px-6 py-2 rounded-md hover:bg-gray-700"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-10 px-6">
+      <div
+        class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-10"
+      >
+        <div>
+          <h2 class="text-xl font-bold mb-2">Headway Engineering Institute</h2>
+          <p class="text-gray-300">
+            Shaping tomorrow's leaders through innovative education <br />
+            <span>and transformative experiences.</span>
+          </p>
+        </div>
+
+        <div>
+          <h2 class="text-xl font-bold mb-2">Quick Links</h2>
+          <ul class="space-y-2">
+            <li>
+              <a
+                href="https://www.facebook.com/headway.ei"
+                target="_blank"
+                class="hover:underline flex items-center gap-2"
+              >
+                <i class="fab fa-facebook text-blue-400"></i> Facebook
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/hei.sylhet/"
+                target="_blank"
+                class="hover:underline flex items-center gap-2"
+              >
+                <i class="fab fa-instagram text-pink-400"></i> Instagram
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/company/headway-engineering-institute-sylhet/posts/?feedView=all"
+                target="_blank"
+                class="hover:underline flex items-center gap-2"
+              >
+                <i class="fab fa-linkedin text-blue-300"></i> LinkedIn
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="">
+          <h2 class="text-xl font-bold mb-2">Contact Info</h2>
+          <p>Headway Engineering Institute</p>
+          <p>
+            Galleria Complex (7th Floor) <br />
+            <span>Zindabazar, Sylhet 3100</span>
+          </p>
+          <p>Phone :+8801318-221526, +8801318-221527</p>
+          <p>Email: info@headway.edu.bd</p>
+        </div>
+      </div>
+
+      <div
+        class="border-t border-gray-700 mt-8 pt-4 text-center text-sm text-gray-400"
+      >
+        Copyright HEI. All Rights Reserved <br />
+        <br />
+        <p>
+          Designed & Developed by
+          <a
+            class="text-blue-500"
+            href="https://www.linkedin.com/in/robaiat-hossain-fardin/"
+            target="_blank"
+            >Robaiat Hossain Fardin</a
+          >
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

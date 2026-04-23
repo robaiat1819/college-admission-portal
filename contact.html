@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>College AMS</title>
+    <!-- Google font Robota? -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- fontawsome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <nav class="sticky top-0 z-50">
+      <div
+        class="border-2 border-blue-700 bg-blue-800 text-white flex flex-wrap items-center justify-between py-2 px-4 sm:px-[50px]"
+      >
+        <div class="flex items-center space-x-3">
+          <img
+            class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl"
+            src="image/logo.png"
+            alt="Logo"
+          />
+          <h1
+            class="text-sm sm:text-xl md:text-2xl font-bold leading-snug ml-2 md:ml-6 text-left"
+          >
+            Headway Engineering Institute<br class="sm:hidden" />
+            <span class="hidden sm:inline">-</span> Admission Portal
+          </h1>
+        </div>
+        <input type="checkbox" id="menu-toggle" class="hidden peer" />
+
+        <label
+          for="menu-toggle"
+          class="block sm:hidden cursor-pointer ml-auto text-xl"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </label>
+
+        <div
+          class="w-full sm:w-auto peer-checked:flex hidden sm:flex flex-col sm:flex-row sm:items-center sm:gap-6 mt-2 sm:mt-0 font-bold text-sm sm:text-base md:text-[17px]"
+        >
+          <ul
+            class="flex flex-col sm:flex-row gap-2 sm:gap-6 text-center w-full sm:w-auto"
+          >
+            <li><a href="#home" class="block py-2 sm:py-0">Home</a></li>
+            <li><a href="#courses" class="block py-2 sm:py-0">Courses</a></li>
+            <li><a href="#Apply" class="block py-2 sm:py-0">Apply</a></li>
+            <li><a href="#contact" class="block py-2 sm:py-0">Contact</a></li>
+            <li><a href="login.html" class="block py-2 sm:py-0">Login</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- contact start here  -->
+
+    <div id="contact" class="scroll-mt-20 max-w-6xl mx-auto px-4 py-12 pb-20">
+      <h2 class="text-4xl font-bold text-center mb-4">Contact Us</h2>
+      <p class="text-center text-lg text-gray-600 mb-12">
+        Have questions? We'd love to hear from you. Send us a message and we'll
+        respond as soon as possible.
+      </p>
+
+      <div class="flex flex-col md:flex-row gap-8">
+        <!-- Contact Info -->
+        <div class="md:w-50% space-y-6">
+          <div>
+            <h3 class="text-xl font-semibold mb-2">Contact Us</h3>
+            <div class="space-y-4">
+              <div class="flex items-start gap-4">
+                <span class="text-xl text-gray-700 mt-1">
+                  <i class="fas fa-envelope"></i>
+                </span>
+
+                <div>
+                  <p class="font-semibold">Email</p>
+                  <p>info@headway.edu.bd</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <!-- <span class="text-2xl"></span> -->
+                <span class="text-gray-700">
+                  <i class="fas fa-phone mr-1 text-blue-500"></i>
+                </span>
+
+                <div>
+                  <p class="font-semibold">Phone</p>
+                  <p>
+                    +8801318-221526 <br />
+                    <span>+8801318-221527</span>
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <!-- <span class="text-2xl">📍</span> -->
+                <span class="text-xl text-gray-700 mt-1">
+                  <i class="fas fa-location-dot"></i>
+                </span>
+
+                <div>
+                  <p class="font-semibold">Address</p>
+                  <p>
+                    Galleria Complex (7th Floor) <br />
+                    <span>Zindabazar, Sylhet 3100</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-gray-100 p-4 rounded-md">
+            <h4 class="font-semibold mb-2">Office Hours</h4>
+            <p>
+              Sunday - Thursday :
+              <span class="float-right">9:00 AM - 3:00 PM</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="md:w-1/2 space-y-4 bg-white shadow-md p-6 rounded-md">
+          <div>
+            <label class="block font-semibold mb-1" for="name">Name *</label>
+            <input
+              type="text"
+              id="name"
+              placeholder="Enter your name"
+              class="w-full border rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            />
+          </div>
+          <div>
+            <label class="block font-semibold mb-1" for="email">Email *</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Enter your email"
+              class="w-full border rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+            />
+          </div>
+          <div>
+            <label class="block font-semibold mb-1" for="message"
+              >Message *</label
+            >
+
+            <input
+              id="message"
+              rows="5"
+              placeholder="Enter your message"
+              class="w-full border rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              required
+              type="text"
+            />
+          </div>
+          <button
+            type="submit"
+            class="bg-gray-900 text-white px-6 py-2 rounded-md hover:bg-gray-700"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

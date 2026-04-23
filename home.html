@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Home</title>
+    <!-- Google font Robota? -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- fontawsome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Navebar start Here -->
+   <nav class="sticky top-0 z-50">
+      <div
+        class="border-2 border-blue-700 bg-blue-800 text-white flex flex-wrap items-center justify-between py-2 px-4 sm:px-[50px]"
+      >
+        <div class="flex items-center space-x-3">
+          <img
+            class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl"
+            src="image/logo.png"
+            alt="Logo"
+          />
+          <h1
+            class="text-sm sm:text-xl md:text-2xl font-bold leading-snug ml-2 md:ml-6 text-left"
+          >
+            Headway Engineering Institute<br class="sm:hidden" />
+            <span class="hidden sm:inline">-</span> Admission Portal
+          </h1>
+        </div>
+        <input type="checkbox" id="menu-toggle" class="hidden peer" />
+
+        <label
+          for="menu-toggle"
+          class="block sm:hidden cursor-pointer ml-auto text-xl"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </label>
+
+        <div
+          class="w-full sm:w-auto peer-checked:flex hidden sm:flex flex-col sm:flex-row sm:items-center sm:gap-6 mt-2 sm:mt-0 font-bold text-sm sm:text-base md:text-[17px]"
+        >
+          <ul
+            class="flex flex-col sm:flex-row gap-2 sm:gap-6 text-center w-full sm:w-auto"
+          >
+            <li><a href="#home" class="block py-2 sm:py-0">Home</a></li>
+            <li><a href="#courses" class="block py-2 sm:py-0">Courses</a></li>
+            <li><a href="#Apply" class="block py-2 sm:py-0">Apply</a></li>
+            <li><a href="#contact" class="block py-2 sm:py-0">Contact</a></li>
+            <li><a href="login.html" class="block py-2 sm:py-0">Login</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Welcome Page start here -->
+
+    <div
+      id="home"
+      class="min-h-screen flex flex-col items-center justify-center bg-gradient-to-b from-slate-100 to-slate-200 text-center px-4"
+    >
+      <h1 class="text-3xl md:text-5xl font-bold text-gray-900 mb-2">
+        Welcome To <br />
+        <span class="text-blue-600 justify-center"
+          >Headway Engineering Institute</span
+        >
+      </h1>
+      <p class="text-gray-600 max-w-xl mt-4 mb-6">
+        Shaping tomorrow's leaders through innovative education, cutting-edge
+        research, and transformative experiences. Your journey to success starts
+        here.
+      </p>
+      <div class="flex gap-4">
+        <a
+          href="apply.html"
+          class="bg-gray-900 text-white px-6 py-2 rounded-lg hover:bg-gray-700 transition"
+          >Apply Now</a
+        >
+        <a
+          href="apply.html"
+          class="border-2 border-gray-800 px-6 py-2 rounded-lg hover:bg-gray-100 transition"
+          >Explore Courses</a
+        >
+      </div>
+    </div>
+  </body>
+</html>
